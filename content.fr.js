@@ -89,18 +89,11 @@ const SITE_CONTENT_FR = {
       tags: ["Unity", "Game jam", "Narration"]
     },
     {
-      title: "Voracis",
-      type: "Jeu de cartes — Unity",
-      role: "Équipe de 3 · Lead designer — systèmes, équilibrage, conception des cartes",
-      blurb: "Un deckbuilder en continu, sans tours, où les joueurs explorent un petit monde, collectent des cartes et affrontent des boss uniques et intéressants.",
-      built: [
-        "Économie d'actions sans tours : des conditions de déclenchement automatiques remplacent l'ordre de jeu",
-        "Système de tension par recharge : l'escalade dépend des actions écoulées plutôt que des tours",
-        "Design des boss — chaque combat repose sur une pression distincte à laquelle le deck doit répondre",
-        "Passes de lisibilité sur les conditions des cartes pour que les déclencheurs se résolvent sans disputes à la table"
-      ],
-      designNote: "Problème de design : la plupart des jeux de cartes perdent leur tension dès que les joueurs maîtrisent le schéma. Supprimer complètement les tours, et lier l'escalade aux actions réellement effectuées plutôt qu'aux tours, garde la pression honnête.",
-      tags: ["Design de systèmes", "Lead designer"]
+      title: "Engine & Fuel",
+      type: "Jeu de cartes — Unity 6 · Navigateur et Windows",
+      blurb: "Un court deckbuilder gothique sans tours. Recharger votre énergie nourrit l'ennemi d'autant : chaque combat consiste à en faire le plus possible avant d'avoir besoin de carburant.",
+      designNote: "Fonctionnement : les règles sont en C# pur, sans code Unity, et les écrans sont construits par-dessus avec UI Toolkit. Le jeu a commencé comme un prototype HTML. Un test automatisé rejoue 45 combats enregistrés à partir de ce prototype et vérifie que la version Unity correspond à chaque étape. Usage de l'IA : le code Unity a été écrit avec Claude, une IA. Les illustrations, icônes, polices, musiques et sons sont faits par des humains et proviennent du domaine public ou de sources sous licence libre.",
+      tags: ["Unity 6", "C#", "UI Toolkit"]
     }
   ],
 
@@ -208,7 +201,7 @@ const SITE_CONTENT_FR = {
       org: "Travail autonome",
       dates: "2023–aujourd'hui",
       points: [
-        "Lead designer sur Voracis — un deckbuilder sans tours reposant sur des conditions de déclenchement automatiques et un système de tension par recharge.",
+        "Engine & Fuel — un deckbuilder gothique sans tours, où recharger son énergie nourrit l'ennemi d'autant.",
         "Conception et livraison d'un overlay de classement en direct pour un organisateur de tournois Riftbound, branché sur l'API de l'événement sans saisie manuelle entre les rondes.",
         "Conception et livraison de trois jeux Unity : Duck Guns, Pablo May Die (GMTK 2024) et Spaghetti Western (GMTK 2025).",
         "Responsable de bout en bout des mécaniques, de l'interface et des systèmes narratifs sous Unity/C#."

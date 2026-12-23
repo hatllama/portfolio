@@ -95,20 +95,13 @@ const SITE_CONTENT = {
       codeUrl: ""
     },
     {
-      title: "Voracis",
-      type: "Card Game — Unity",
-      role: "Team of 3 · Lead designer — systems, balance, card design",
-      blurb: "A no-turn, continuous-play deckbuilder where players explore a small world, gather cards, and take on unique and interesting bosses.",
-      built: [
-        "No-turn action economy: automatic trigger conditions in place of turn order",
-        "Refill-based tension system driving escalation off elapsed actions rather than rounds",
-        "Boss encounter design — each fight built around a distinct pressure the deck has to answer",
-        "Card-condition readability passes so triggers resolve without table arguments"
-      ],
-      designNote: "Design problem: most card games lose tension once players learn the pattern. Removing turns entirely, and tying escalation directly to real elapsed actions rather than rounds, keeps the pressure honest.",
-      tags: ["Systems Design", "Lead Designer"],
-      image: "images/cards.png",
-      playUrl: "",
+      title: "Engine & Fuel",
+      type: "Card Game — Unity 6 · Browser & Windows",
+      blurb: "A short gothic deckbuilder with no turns. Refilling your energy feeds the enemy by the same amount, so every fight is about how much you can do before you need more fuel.",
+      designNote: "How it works: The rules are plain C# with no Unity code in them, and the screens are built on top with UI Toolkit. The game began as an HTML prototype. An automated test replays 45 fights recorded from that prototype and checks that the Unity version matches every step. Use of AI: The Unity code was written with Claude, an AI. The art, icons, fonts, music and sounds are human-made, from public domain and openly licensed sources.",
+      tags: ["Unity 6", "C#", "UI Toolkit"],
+      image: "images/engine-and-fuel.jpg",
+      playUrl: "", // add the itch.io link once the page is public
       codeUrl: ""
     }
   ],
@@ -240,7 +233,7 @@ const SITE_CONTENT = {
       org: "Self-Employed",
       dates: "2023–Present",
       points: [
-        "Lead designer on Voracis — a no-turn deckbuilder built on automatic trigger conditions and a refill-based tension system.",
+        "Engine & Fuel — a gothic deckbuilder with no turns, where refilling your energy feeds the enemy by the same amount.",
         "Built and shipped a live standings overlay for a Riftbound tournament organiser, running against the event API with no manual data entry between rounds.",
         "Designed and shipped three Unity games: Duck Guns, Pablo May Die (GMTK 2024), and Spaghetti Western (GMTK 2025).",
         "Own mechanics, UI, and narrative systems end to end in Unity/C#."
