@@ -85,7 +85,7 @@ const PAGES = {
   narrative: {
     file: 'narrative.html',
     sections: ['about', 'tabletop', 'games', 'experience', 'education', 'skills', 'influences', 'personal', 'links'],
-    games: ['Spaghetti Western', 'Engine & Fuel']
+    games: ['Spaghetti Western']
   },
   dev: {
     file: 'dev.html',

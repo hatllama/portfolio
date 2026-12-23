@@ -156,7 +156,7 @@ const SITE_CONTENT = {
     campaigns: [
       {
         title: "Ebonthar",
-        summary: "A three year long campaign (2023–26) that followed my players from levels 3 to 15. They explored a large expansive kingdom, unraveled a complex conspiracy and battled their way through a variety of different encounters.",
+        summary: "A three year long campaign (2023–26) that followed my players from levels 3 to 15. A continent-spanning adventure told location by location: a tribal land of monster hunters, a medieval city of intrigue, a spirit desert, and a final fight against a queen trying to become an archfey.",
         link: "",
         linkLabel: "",
         statblocks: [
@@ -185,7 +185,7 @@ const SITE_CONTENT = {
       },
       {
         title: "Gods Above, Gods Below",
-        summary: "An in-progress campaign set in a world where the gods walk it directly. An investigation arc from it is in development as a D&D module for public release.",
+        summary: "An in-progress campaign set in a world where the gods walk it directly. It opens on a conspiracy to take control of a city. An investigation arc from it is in development as a D&D module for public release.",
         statblocks: []
       }
     ]

@@ -150,7 +150,7 @@ const SITE_CONTENT_FR = {
     campaigns: [
       {
         title: "Ebonthar",
-        summary: "Une campagne de trois ans (2023–26) qui a mené mes joueurs du niveau 3 au niveau 15. Ils ont exploré un vaste royaume, démêlé une conspiration complexe et affronté une grande variété de rencontres.",
+        summary: "Une campagne de trois ans (2023–26) qui a mené mes joueurs du niveau 3 au niveau 15. Une aventure à l'échelle d'un continent, racontée lieu par lieu : une terre tribale de chasseurs de monstres, une cité médiévale d'intrigues, un désert des esprits et un combat final contre une reine qui tente de devenir une archifée.",
         statblocks: [
           {
             name: "Shun Nonibu, patriarche de la famille Nonibu",
@@ -174,7 +174,7 @@ const SITE_CONTENT_FR = {
       },
       {
         title: "Gods Above, Gods Below",
-        summary: "Une campagne en cours dans un monde où les dieux marchent directement parmi les mortels. Un de ses arcs d'enquête est en développement sous forme de module D&D destiné au public."
+        summary: "Une campagne en cours dans un monde où les dieux marchent directement parmi les mortels. Elle s'ouvre sur une conspiration pour prendre le contrôle d'une cité. Un de ses arcs d'enquête est en développement sous forme de module D&D destiné au public."
       }
     ]
   },
