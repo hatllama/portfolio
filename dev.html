@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zaki Pugh-Fradot — Game Developer &amp; QA</title>
+<meta name="description" content="Development and QA portfolio — tools, web projects, testing and Unity games.">
+
+<meta property="og:title" content="Zaki Pugh-Fradot — Game Developer &amp; QA">
+<meta property="og:description" content="Development and QA portfolio — tools, web projects, testing and Unity games.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hatllama.github.io/portfolio/images/war-table.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dev">
+
+<nav>
+  <div class="wrap">
+    <div class="nav-name" id="nav-name">—</div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#games" data-i18n="nav.games">Games</a></li>
+      <li><a href="#tabletop" data-i18n="nav.tabletop">Tabletop</a></li>
+      <li><a href="#influences" data-i18n="nav.influences">Influences</a></li>
+      <li><a href="#technical" data-i18n="nav.technical">Technical</a></li>
+      <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+      <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="#personal" data-i18n="nav.personal">Personal</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      <li><button class="lang-toggle" id="lang-toggle" type="button"></button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-eyebrow" id="hero-eyebrow">Portfolio</div>
+    <h1 id="hero-name">—</h1>
+    <p class="hero-tagline" id="hero-tagline"></p>
+    <div class="hero-meta" id="hero-meta"></div>
+    <div class="links-row hero-actions" id="hero-actions"></div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.about">About</span></h2><div class="rule"></div></div>
+    <p class="about-text" id="about-text"></p>
+  </div>
+</section>
+
+<section id="games">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.games">Featured Games</span></h2><div class="rule"></div></div>
+    <div class="grid cols-3" id="games-grid"></div>
+  </div>
+</section>
+
+<section id="tabletop">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.tabletop">Tabletop &amp; Worldbuilding</span></h2><div class="rule"></div></div>
+    <p class="section-lede" id="tabletop-intro"></p>
+    <div id="campaigns"></div>
+  </div>
+</section>
+
+
+<section id="influences">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.influences">Influences &amp; Reading</span></h2><div class="rule"></div></div>
+    <p class="section-lede" id="influences-intro"></p>
+    <ul class="influences-list" id="influences-list"></ul>
+  </div>
+</section>
+
+<section id="technical">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.technical">Technical Projects</span></h2><div class="rule"></div></div>
+    <div class="grid cols-2" id="technical-grid"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.experience">Experience</span></h2><div class="rule"></div></div>
+    <div id="experience-list"></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.education">Education</span></h2><div class="rule"></div></div>
+    <div id="education-list"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.skills">Skills</span></h2><div class="rule"></div></div>
+    <div class="skills-grid" id="skills-grid"></div>
+  </div>
+</section>
+
+<section id="personal">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.personal">Personal</span></h2><div class="rule"></div></div>
+    <p class="section-lede" id="personal-intro"></p>
+    <ul class="personal-list" id="personal-list"></ul>
+  </div>
+</section>
+
+<section id="links">
+  <div class="wrap">
+    <div class="section-head"><h2><span class="mark">&#8225;</span> <span data-i18n="h.links">Links</span></h2><div class="rule"></div></div>
+    <div class="links-row" id="links-row"></div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="rule-full"></div>
+    <a class="resume-btn" id="resume-link" href="#" data-i18n="resume">Download Résumé</a>
+    <div class="fine" id="footer-fine"></div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script src="content.js"></script>
+<script src="content.fr.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

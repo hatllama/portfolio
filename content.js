@@ -49,6 +49,49 @@ const SITE_CONTENT = {
   // part he said was missing. Keep each line to one concrete thing.
   featuredProjects: [
     {
+      "title": "Engine & Fuel",
+      "type": "Case Study — Deckbuilder · Unity 6 · Browser & Windows",
+      "blurb": "A short gothic deckbuilder with no turns. Refilling your energy feeds the enemy by the same amount, so every fight is about how much you can do before you need more fuel.",
+      "sections": [
+        {
+          "label": "The core idea",
+          "items": [
+            "No turns: play cards for as long as you have energy. When you run dry, you refill, and the enemy's meter climbs by the same amount.",
+            "Enemies never attack on their own. Their Magic Cards punish the way you play, and most get worse as the meter rises."
+          ]
+        },
+        {
+          "label": "What the player decides",
+          "items": [
+            "A deck of 20 built from 15 different cards: Strikes, Spells and Elements.",
+            "5 Magic Cards out of 11. They are your engine, and playing cards in the right order sets them off.",
+            "Which of the first two bosses to face first, and how to rebuild before the finale."
+          ]
+        },
+        {
+          "label": "My part",
+          "items": [
+            "Everything except the code, art and music: the design and the balance.",
+            "The Unity code was written with Claude, an AI. Art, icons, fonts, music and sounds are human-made, from public domain and openly licensed sources."
+          ]
+        },
+        {
+          "label": "What I learned",
+          "items": [
+            "Mainly how to balance, and how to use people's feedback to improve the final product."
+          ]
+        }
+      ],
+      "tags": [
+        "Unity 6",
+        "C#",
+        "UI Toolkit"
+      ],
+      "image": "images/engine-and-fuel.jpg",
+      "playUrl": "https://hatllama.itch.io/engine-fuel",
+      "codeUrl": ""
+    },
+    {
       title: "Pablo May Die",
       type: "Roguelike — GMTK Game Jam 2024",
       role: "Team of 8 · Project lead & lead designer — mechanics, direction, upgrade system, audio setup, balance",
@@ -93,18 +136,8 @@ const SITE_CONTENT = {
       image: "images/Pasta.png",
       playUrl: "https://hatllama.itch.io/spaghetti-western",
       codeUrl: ""
-    },
-    {
-      title: "Engine & Fuel",
-      type: "Card Game — Unity 6 · Browser & Windows",
-      role: "I did everything except the code, art and music",
-      blurb: "A short gothic deckbuilder with no turns. Refilling your energy feeds the enemy by the same amount, so every fight is about how much you can do before you need more fuel.",
-      designNote: "What I learned: mainly how to balance, and how to use people's feedback to improve the final product. How it works: The rules are plain C# with no Unity code in them, and the screens are built on top with UI Toolkit. The game began as an HTML prototype. An automated test replays 45 fights recorded from that prototype and checks that the Unity version matches every step. Use of AI: The Unity code was written with Claude, an AI. The art, icons, fonts, music and sounds are human-made, from public domain and openly licensed sources.",
-      tags: ["Unity 6", "C#", "UI Toolkit"],
-      image: "images/engine-and-fuel.jpg",
-      playUrl: "https://hatllama.itch.io/engine-fuel",
-      codeUrl: ""
     }
+    
   ],
 
   // ---------- TABLETOP / WORLDBUILDING ----------
@@ -237,7 +270,7 @@ const SITE_CONTENT = {
         "Engine & Fuel — a gothic deckbuilder with no turns, where refilling your energy feeds the enemy by the same amount.",
         "Built and shipped a live standings overlay for a Riftbound tournament organiser, running against the event API with no manual data entry between rounds.",
         "Designed and shipped three Unity games: Duck Guns, Pablo May Die (GMTK 2024), and Spaghetti Western (GMTK 2025).",
-        "Own mechanics, UI, and narrative systems end to end in Unity/C#."
+        "Led design on my game projects: mechanics, balance and narrative."
       ]
     },
     {

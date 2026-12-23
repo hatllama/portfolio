@@ -73,12 +73,52 @@ function builtList(items) {
   ]);
 }
 
+/* ---------- Pages ---------- */
+// index.html, narrative.html and dev.html share this content; each shows its own cut.
+const PAGE = document.body.dataset.page || 'design';
+const PAGES = {
+  design: {
+    file: 'index.html',
+    sections: ['about', 'games', 'tabletop', 'technical', 'experience', 'education', 'skills', 'influences', 'personal', 'links'],
+    technical: ['Statblock Forge & War Table', 'Riftbound AI']
+  },
+  narrative: {
+    file: 'narrative.html',
+    sections: ['about', 'tabletop', 'games', 'experience', 'education', 'skills', 'influences', 'personal', 'links'],
+    games: ['Spaghetti Western', 'Engine & Fuel']
+  },
+  dev: {
+    file: 'dev.html',
+    sections: ['about', 'technical', 'games', 'experience', 'education', 'skills', 'links']
+  }
+};
+
+function pick(list, titles) {
+  return titles ? titles.map(t => (list || []).find(p => p.title === t)).filter(Boolean) : (list || []);
+}
+
+function arrangeSections(ids) {
+  const footer = document.getElementById('contact');
+  document.querySelectorAll('section').forEach(s => { if (!ids.includes(s.id)) s.style.display = 'none'; });
+  ids.forEach(id => footer.parentNode.insertBefore(document.getElementById(id), footer));
+  const nav = document.getElementById('nav-links');
+  const last = nav.querySelector('a[href="#contact"]').parentElement;
+  nav.querySelectorAll('a').forEach(a => {
+    const id = a.getAttribute('href').slice(1);
+    if (id !== 'contact' && !ids.includes(id)) a.parentElement.style.display = 'none';
+  });
+  ids.forEach(id => {
+    const a = nav.querySelector(`a[href="#${id}"]`);
+    if (a) nav.insertBefore(a.parentElement, last);
+  });
+}
+
 function render() {
   /* ---------- Nav + Hero ---------- */
   document.getElementById('nav-name').textContent = C.identity.name;
   document.getElementById('hero-name').textContent = C.identity.name;
   document.getElementById('hero-tagline').textContent = C.identity.tagline;
-  document.getElementById('hero-eyebrow').textContent = C.identity.role;
+  document.getElementById('hero-eyebrow').textContent = T.roles[PAGE];
 
   const metaWrap = document.getElementById('hero-meta');
   metaWrap.textContent = '';
@@ -98,13 +138,13 @@ function render() {
   });
 
   /* ---------- About ---------- */
-  document.getElementById('about-text').textContent = (C.about || '').replace(/\s+/g, ' ').trim();
+  document.getElementById('about-text').textContent = ((PAGE === 'dev' ? C.about : T.aboutGames) || '').replace(/\s+/g, ' ').trim();
 
   /* ---------- Games (editorial entries, no card boxes) ---------- */
   const gamesGrid = document.getElementById('games-grid');
   gamesGrid.className = 'entries';
   gamesGrid.textContent = '';
-  (C.featuredProjects || []).forEach(p => {
+  pick(C.featuredProjects, PAGES[PAGE].games).forEach(p => {
     const links = el('div', { class: 'entry-links' });
     if (p.playUrl) links.appendChild(el('a', { text: T.play, attrs: { href: p.playUrl, target: '_blank', rel: 'noopener' } }));
     if (p.codeUrl) links.appendChild(el('a', { text: T.code, attrs: { href: p.codeUrl, target: '_blank', rel: 'noopener' } }));
@@ -115,6 +155,10 @@ function render() {
       p.role ? el('p', { class: 'entry-role', text: p.role }) : null,
       el('p', { class: 'entry-blurb', text: p.blurb }),
       builtList(p.built),
+      ...(p.sections || []).map(sec => el('div', { class: 'outcome' }, [
+        el('div', { class: 'built-label', text: sec.label }),
+        el('ul', { class: 'entry-points' }, (sec.items || []).map(t => el('li', { text: t })))
+      ])),
       p.designNote ? el('p', { class: 'entry-note', text: p.designNote }) : null,
       tagLine(p.tags),
       links
@@ -167,7 +211,7 @@ function render() {
   const techGrid = document.getElementById('technical-grid');
   techGrid.className = 'entries';
   techGrid.textContent = '';
-  (C.technicalProjects || []).forEach(p => {
+  pick(C.technicalProjects, PAGES[PAGE].technical).forEach(p => {
     const links = el('div', { class: 'entry-links' });
     if (p.liveUrl) links.appendChild(el('a', { text: T.live, attrs: { href: p.liveUrl, target: '_blank', rel: 'noopener' } }));
     if (p.codeUrl) links.appendChild(el('a', { text: T.code, attrs: { href: p.codeUrl, target: '_blank', rel: 'noopener' } }));
@@ -285,6 +329,10 @@ function render() {
   (C.identity.links || []).forEach(link => {
     linksRow.appendChild(el('a', { class: 'link-chip', text: link.label, attrs: { href: link.url, target: '_blank', rel: 'noopener' } }));
   });
+  Object.entries(PAGES).filter(([key]) => key !== PAGE).forEach(([key, page]) => {
+    linksRow.appendChild(el('a', { class: 'link-chip', text: T.pageNames[key], attrs: { href: page.file } }));
+  });
+  arrangeSections(PAGES[PAGE].sections.filter(id => document.getElementById(id).style.display !== 'none'));
 }
 
 function applyLang(next) {
@@ -292,8 +340,8 @@ function applyLang(next) {
   C = CONTENT[lang];
   T = UI_STRINGS[lang];
   document.documentElement.lang = lang;
-  document.title = T.title;
-  document.querySelector('meta[name="description"]').setAttribute('content', T.description);
+  document.title = `${C.identity.name} — ${T.roles[PAGE]}`;
+  if (PAGE === 'design') document.querySelector('meta[name="description"]').setAttribute('content', T.description);
   document.querySelectorAll('[data-i18n]').forEach(n => { n.textContent = T[n.dataset.i18n]; });
   const toggle = document.getElementById('lang-toggle');
   toggle.textContent = T.toggleLabel;
