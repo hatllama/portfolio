@@ -91,8 +91,9 @@ const SITE_CONTENT_FR = {
     {
       title: "Engine & Fuel",
       type: "Jeu de cartes — Unity 6 · Navigateur et Windows",
+      role: "J'ai tout fait sauf le code, les illustrations et la musique",
       blurb: "Un court deckbuilder gothique sans tours. Recharger votre énergie nourrit l'ennemi d'autant : chaque combat consiste à en faire le plus possible avant d'avoir besoin de carburant.",
-      designNote: "Fonctionnement : les règles sont en C# pur, sans code Unity, et les écrans sont construits par-dessus avec UI Toolkit. Le jeu a commencé comme un prototype HTML. Un test automatisé rejoue 45 combats enregistrés à partir de ce prototype et vérifie que la version Unity correspond à chaque étape. Usage de l'IA : le code Unity a été écrit avec Claude, une IA. Les illustrations, icônes, polices, musiques et sons sont faits par des humains et proviennent du domaine public ou de sources sous licence libre.",
+      designNote: "Ce que j'ai appris : surtout à équilibrer un jeu et à utiliser les retours des gens pour améliorer le produit final. Fonctionnement : les règles sont en C# pur, sans code Unity, et les écrans sont construits par-dessus avec UI Toolkit. Le jeu a commencé comme un prototype HTML. Un test automatisé rejoue 45 combats enregistrés à partir de ce prototype et vérifie que la version Unity correspond à chaque étape. Usage de l'IA : le code Unity a été écrit avec Claude, une IA. Les illustrations, icônes, polices, musiques et sons sont faits par des humains et proviennent du domaine public ou de sources sous licence libre.",
       tags: ["Unity 6", "C#", "UI Toolkit"]
     }
   ],

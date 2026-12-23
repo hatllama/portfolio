@@ -97,11 +97,12 @@ const SITE_CONTENT = {
     {
       title: "Engine & Fuel",
       type: "Card Game — Unity 6 · Browser & Windows",
+      role: "I did everything except the code, art and music",
       blurb: "A short gothic deckbuilder with no turns. Refilling your energy feeds the enemy by the same amount, so every fight is about how much you can do before you need more fuel.",
-      designNote: "How it works: The rules are plain C# with no Unity code in them, and the screens are built on top with UI Toolkit. The game began as an HTML prototype. An automated test replays 45 fights recorded from that prototype and checks that the Unity version matches every step. Use of AI: The Unity code was written with Claude, an AI. The art, icons, fonts, music and sounds are human-made, from public domain and openly licensed sources.",
+      designNote: "What I learned: mainly how to balance, and how to use people's feedback to improve the final product. How it works: The rules are plain C# with no Unity code in them, and the screens are built on top with UI Toolkit. The game began as an HTML prototype. An automated test replays 45 fights recorded from that prototype and checks that the Unity version matches every step. Use of AI: The Unity code was written with Claude, an AI. The art, icons, fonts, music and sounds are human-made, from public domain and openly licensed sources.",
       tags: ["Unity 6", "C#", "UI Toolkit"],
       image: "images/engine-and-fuel.jpg",
-      playUrl: "", // add the itch.io link once the page is public
+      playUrl: "https://hatllama.itch.io/engine-fuel",
       codeUrl: ""
     }
   ],
