@@ -212,6 +212,8 @@ section:first-of-type { border-top: none; }
 }
 .link-chip:hover { border-color: var(--gold); color: var(--gold); }
 
+.hero-actions { align-items: center; opacity: 0; animation: rise 0.7s ease forwards 0.7s; }
+
 /* ---------- Lightbox ---------- */
 .entry-media img, .statblock-media img { cursor: zoom-in; }
 .lightbox {

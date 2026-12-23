@@ -52,18 +52,17 @@ const SITE_CONTENT_FR = {
 
   featuredProjects: [
     {
-      title: "Voracis",
-      type: "Jeu de cartes — Unity",
-      role: "Équipe de 3 · Lead designer — systèmes, équilibrage, conception des cartes",
-      blurb: "Un deckbuilder en continu, sans tours, où les joueurs explorent un petit monde, collectent des cartes et affrontent des boss uniques et intéressants. Actuellement en phase d'itération sur l'équilibrage avec une petite équipe.",
+      title: "Pablo May Die",
+      type: "Roguelike — GMTK Game Jam 2024",
+      role: "Équipe de 8 · Chef de projet et lead designer — mécaniques, direction, système d'améliorations, audio, équilibrage",
+      blurb: "Un roguelike inspiré de Vampire Survivors, réalisé en 48 heures.",
       built: [
-        "Économie d'actions sans tours : des conditions de déclenchement automatiques remplacent l'ordre de jeu",
-        "Système de tension par recharge : l'escalade dépend des actions écoulées plutôt que des tours",
-        "Design des boss — chaque combat repose sur une pression distincte à laquelle le deck doit répondre",
-        "Passes de lisibilité sur les conditions des cartes pour que les déclencheurs se résolvent sans disputes à la table"
+        "Système de vagues d'ennemis et rythme des parties",
+        "Mécaniques d'amélioration et combinaisons d'armes dynamiques",
+        "Menus, écrans de victoire et de défaite, intégration audio"
       ],
-      designNote: "Problème de design : la plupart des jeux de cartes perdent leur tension dès que les joueurs maîtrisent le schéma. Supprimer complètement les tours, et lier l'escalade aux actions réellement effectuées plutôt qu'aux tours, garde la pression honnête.",
-      tags: ["Design de systèmes", "Lead designer", "En développement"]
+      designNote: "Le principal défi de design était de créer un sentiment de progression et de tension sans mécaniques au tour par tour. Équilibrer la courbe de difficulté et donner du sens à chaque partie était la clé.",
+      tags: ["Unity", "Game jam", "Roguelike"]
     },
     {
       title: "Duck Guns",
@@ -79,19 +78,6 @@ const SITE_CONTENT_FR = {
       tags: ["Unity", "C#", "Arcade"]
     },
     {
-      title: "Pablo May Die",
-      type: "Roguelike — GMTK Game Jam 2024",
-      role: "Équipe de 8 · Chef de projet et lead designer — mécaniques, direction, système d'améliorations, audio, équilibrage",
-      blurb: "Un roguelike inspiré de Vampire Survivors, réalisé en 48 heures.",
-      built: [
-        "Système de vagues d'ennemis et rythme des parties",
-        "Mécaniques d'amélioration et combinaisons d'armes dynamiques",
-        "Menus, écrans de victoire et de défaite, intégration audio"
-      ],
-      designNote: "Le principal défi de design était de créer un sentiment de progression et de tension sans mécaniques au tour par tour. Équilibrer la courbe de difficulté et donner du sens à chaque partie était la clé.",
-      tags: ["Unity", "Game jam", "Roguelike"]
-    },
-    {
       title: "Spaghetti Western",
       type: "Jeu de réflexion — GMTK Game Jam 2025",
       role: "Équipe de 8 · Chef de projet et lead designer — histoire, mécaniques, direction, équilibrage",
@@ -100,19 +86,32 @@ const SITE_CONTENT_FR = {
         "Conception des énigmes narratives et des jeux de mots.",
         "Organisation et gestion de l'équipe pour terminer le jeu dans les délais de la jam."
       ],
-      designNote: "Le défi de design tenait surtout à la gestion de plusieurs projets en parallèle. J'ai dû organiser mon temps efficacement pour que le jeu soit terminé dans les délais de la jam.",
       tags: ["Unity", "Game jam", "Narration"]
+    },
+    {
+      title: "Voracis",
+      type: "Jeu de cartes — Unity",
+      role: "Équipe de 3 · Lead designer — systèmes, équilibrage, conception des cartes",
+      blurb: "Un deckbuilder en continu, sans tours, où les joueurs explorent un petit monde, collectent des cartes et affrontent des boss uniques et intéressants.",
+      built: [
+        "Économie d'actions sans tours : des conditions de déclenchement automatiques remplacent l'ordre de jeu",
+        "Système de tension par recharge : l'escalade dépend des actions écoulées plutôt que des tours",
+        "Design des boss — chaque combat repose sur une pression distincte à laquelle le deck doit répondre",
+        "Passes de lisibilité sur les conditions des cartes pour que les déclencheurs se résolvent sans disputes à la table"
+      ],
+      designNote: "Problème de design : la plupart des jeux de cartes perdent leur tension dès que les joueurs maîtrisent le schéma. Supprimer complètement les tours, et lier l'escalade aux actions réellement effectuées plutôt qu'aux tours, garde la pression honnête.",
+      tags: ["Design de systèmes", "Lead designer"]
     }
   ],
 
   tabletopWork: {
-    intro: `Deux longues campagnes maison de D&D et environ quatre ans de travail de conception continu :
+    intro: `Deux longues campagnes maison de D&D avec plus de 50 blocs de statistiques maison, en plus de jouer à D&D depuis 2020 :
     cadres de jeu, panthéons, factions et intrigues, ainsi que le design des monstres et des rencontres qui les sous-tendent.
     Cliquez sur un bloc de statistiques pour le lire en grand.`,
     campaigns: [
       {
         title: "Ebonthar",
-        summary: "Une campagne de trois ans qui a mené mes joueurs du niveau 3 au niveau 15. Ils ont exploré un vaste royaume, démêlé une conspiration complexe et affronté une grande variété de rencontres.",
+        summary: "Une campagne de trois ans (2023–26) qui a mené mes joueurs du niveau 3 au niveau 15. Ils ont exploré un vaste royaume, démêlé une conspiration complexe et affronté une grande variété de rencontres.",
         statblocks: [
           {
             name: "Shun Nonibu, patriarche de la famille Nonibu",
@@ -136,8 +135,7 @@ const SITE_CONTENT_FR = {
       },
       {
         title: "Gods Above, Gods Below",
-        summary: "Une campagne en cours dans un monde où les dieux marchent directement parmi les mortels. Elle est en cours d'adaptation en module D&D pour une publication publique ; Kanka contient des notes et un travail en cours, pas des résultats finaux.",
-        linkLabel: "Ouvrir la bible du monde sur Kanka →"
+        summary: "Une campagne en cours dans un monde où les dieux marchent directement parmi les mortels. Un de ses arcs d'enquête est en développement sous forme de module D&D destiné au public."
       }
     ]
   },
@@ -153,22 +151,6 @@ const SITE_CONTENT_FR = {
 
   technicalProjects: [
     {
-      title: "Riftbound AI",
-      type: "Moteur de règles et IA de playtest",
-      blurb: "Un moteur de règles sur mesure pour le jeu de cartes Riftbound (format Duel), surmonté de joueurs IA en auto-apprentissage, utilisé pour trouver des decks atypiques et efficaces et tester l'effet des nouvelles cartes sur le jeu. J'ai dirigé le design, tranché les interactions entre cartes et fixé les critères de taux de victoire que chaque version de l'IA devait atteindre.",
-      disclaimer: "Projet de fan non officiel. Non affilié à Riot Games et non approuvé par Riot Games.",
-      sections: [
-        {
-          label: "Points forts",
-          items: [
-            "~290 cartes implémentées, avec information cachée et matchs au meilleur des trois.",
-            "La dernière IA gagne 85 à 96 % des parties contre un joueur de référence sur dix decks."
-          ]
-        }
-      ],
-      tags: ["Python", "Moteur de règles sur mesure", "Apprentissage par renforcement (PPO)", "MCTS à ensembles d'information", "Réalisé avec Claude Code"]
-    },
-    {
       title: "Statblock Forge & War Table",
       type: "Boîte à outils de préparation D&D — simulateur de combat tactique",
       blurb: "Les MJ doivent souvent deviner si une rencontre est trop facile ou trop mortelle. Statblock Forge construit la rencontre, et War Table la rejoue des milliers de fois sur une grille, puis affiche les probabilités et un replay qui explique pourquoi chaque créature a agi ainsi.",
@@ -183,6 +165,22 @@ const SITE_CONTENT_FR = {
         }
       ],
       tags: ["JavaScript", "Outillage", "Simulation", "Comportement d'IA", "Game design"]
+    },
+    {
+      title: "Riftbound AI",
+      type: "Moteur de règles et IA de playtest",
+      blurb: "Un moteur de règles sur mesure pour le jeu de cartes Riftbound (format Duel), surmonté de joueurs IA en auto-apprentissage, utilisé pour trouver des decks atypiques et efficaces et tester l'effet des nouvelles cartes sur le jeu. J'ai dirigé le design, tranché les interactions entre cartes et fixé les critères de taux de victoire que chaque version de l'IA devait atteindre.",
+      disclaimer: "Projet de fan non officiel. Non affilié à Riot Games et non approuvé par Riot Games.",
+      sections: [
+        {
+          label: "Points forts",
+          items: [
+            "~290 cartes implémentées, avec information cachée et matchs au meilleur des trois.",
+            "La dernière IA gagne 85 à 96 % des parties contre un joueur de référence sur dix decks."
+          ]
+        }
+      ],
+      tags: ["Python", "Moteur de règles sur mesure", "Apprentissage par renforcement (PPO)", "MCTS à ensembles d'information", "Réalisé avec Claude Code"]
     },
     {
       title: "Riftbound Tournament Overlay",
@@ -206,17 +204,6 @@ const SITE_CONTENT_FR = {
 
   experience: [
     {
-      title: "Playtest communautaire et support joueurs (contrat)",
-      org: "Kotoko Inc.",
-      dates: "2026–aujourd'hui",
-      points: [
-        "Animation de sessions de playtest en direct pour un jeu-service : réponses en temps réel aux questions des joueurs, désamorçage des conflits et maintien d'un environnement de test constructif.",
-        "Retours structurés sur les mécaniques assignées, avec identification des problèmes d'ergonomie et d'équilibrage.",
-        "Interface entre les joueurs et l'équipe de développement : isolation des bugs récurrents et rédaction de rapports exploitables.",
-        "Support opérationnel quotidien pour les fonctionnalités du jeu-service."
-      ]
-    },
-    {
       title: "Game designer en freelance",
       org: "Travail autonome",
       dates: "2023–aujourd'hui",
@@ -239,10 +226,21 @@ const SITE_CONTENT_FR = {
     {
       title: "Développement backend",
       org: "Lookout",
-      dates: "2025",
+      dates: "juin 2025 – mars 2026",
       points: [
         "Conception de la suite de tests du système backend au sein d'une équipe de plus de 8 personnes.",
         "Relecture des pull requests et test du code des coéquipiers."
+      ]
+    },
+    {
+      title: "Playtest communautaire et support joueurs (contrat)",
+      org: "Kotoko Inc.",
+      dates: "févr. – août 2024",
+      points: [
+        "Animation de sessions de playtest en direct pour un jeu-service : réponses en temps réel aux questions des joueurs, désamorçage des conflits et maintien d'un environnement de test constructif.",
+        "Retours structurés sur les mécaniques assignées, avec identification des problèmes d'ergonomie et d'équilibrage.",
+        "Interface entre les joueurs et l'équipe de développement : isolation des bugs récurrents et rédaction de rapports exploitables.",
+        "Support opérationnel quotidien pour les fonctionnalités du jeu-service."
       ]
     }
   ],
@@ -264,7 +262,7 @@ const SITE_CONTENT_FR = {
   skills: {
     "Design": ["Équilibrage de systèmes et de mécaniques", "Design de rencontres", "Prototypage rapide", "Playtests et itération", "Conception de campagnes maison et de jeu de rôle"],
     "Narration et worldbuilding": ["Worldbuilding et architecture du lore", "Design narratif", "Conception de panthéons et de factions", "Structure d'arcs sur plusieurs sessions"],
-    "Moteurs et outils": ["Unity", "C#", "JavaScript / TypeScript", "Git et GitHub", "Kanka", "Unreal Engine", "Blueprints", "C++"],
+    "Moteurs et outils": ["Unity", "C#", "JavaScript / TypeScript", "Git et GitHub", "Kanka", "Unreal Engine, Blueprints et C++ (en apprentissage)"],
     "Playtests et retours joueurs": ["Animation de playtests en direct", "Rapports de retours structurés", "Tri des bugs", "Désamorçage des conflits"],
     "Langues": ["Anglais", "Français", "Espagnol"]
   },

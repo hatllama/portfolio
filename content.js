@@ -49,20 +49,19 @@ const SITE_CONTENT = {
   // part he said was missing. Keep each line to one concrete thing.
   featuredProjects: [
     {
-      title: "Voracis",
-      type: "Card Game — Unity",
-      role: "Team of 3 · Lead designer — systems, balance, card design",
-      blurb: "A no-turn, continuous-play deckbuilder where players explore a small world, gather cards, and take on unique and interesting bosses. Currently in balance iteration with a small team.",
+      title: "Pablo May Die",
+      type: "Roguelike — GMTK Game Jam 2024",
+      role: "Team of 8 · Project lead & lead designer — mechanics, direction, upgrade system, audio setup, balance",
+      blurb: "A Vampire Survivors-inspired roguelike built in 48 hours.",
       built: [
-        "No-turn action economy: automatic trigger conditions in place of turn order",
-        "Refill-based tension system driving escalation off elapsed actions rather than rounds",
-        "Boss encounter design — each fight built around a distinct pressure the deck has to answer",
-        "Card-condition readability passes so triggers resolve without table arguments"
+        "Enemy wave system and run pacing",
+        "Upgrade mechanics and dynamic weapon combos",
+        "Menus, success and death states, audio integration"
       ],
-      designNote: "Design problem: most card games lose tension once players learn the pattern. Removing turns entirely, and tying escalation directly to real elapsed actions rather than rounds, keeps the pressure honest.",
-      tags: ["Systems Design", "Lead Designer", "In Development"],
-      image: "images/cards.png",
-      playUrl: "",
+      designNote: "The main design challenge was creating a sense of progression and tension without traditional turn-based mechanics. Balancing the difficulty curve and making each run feel meaningful was the key.",
+      tags: ["Unity", "Game Jam", "Roguelike"],
+      image: "images/Pablo.png",
+      playUrl: "https://hatllama.itch.io/pablo-may-die",
       codeUrl: ""
     },
     {
@@ -82,22 +81,6 @@ const SITE_CONTENT = {
       codeUrl: ""
     },
     {
-      title: "Pablo May Die",
-      type: "Roguelike — GMTK Game Jam 2024",
-      role: "Team of 8 · Project lead & lead designer — mechanics, direction, upgrade system, audio setup, balance",
-      blurb: "A Vampire Survivors-inspired roguelike built in 48 hours.",
-      built: [
-        "Enemy wave system and run pacing",
-        "Upgrade mechanics and dynamic weapon combos",
-        "Menus, success and death states, audio integration"
-      ],
-      designNote: "The main design challenge was creating a sense of progression and tension without traditional turn-based mechanics. Balancing the difficulty curve and making each run feel meaningful was the key.",
-      tags: ["Unity", "Game Jam", "Roguelike"],
-      image: "images/Pablo.png",
-      playUrl: "https://hatllama.itch.io/pablo-may-die",
-      codeUrl: ""
-    },
-    {
       title: "Spaghetti Western",
       type: "Puzzle Game — GMTK Game Jam 2025",
       role: "Team of 8 · Project lead & lead designer — story, mechanics, direction, balance",
@@ -106,10 +89,26 @@ const SITE_CONTENT = {
         "Designed the narrative puzzles and wordplay.",
         "Organised and managed the team to ensure the game was completed within the jam's time constraints.",
       ],
-      designNote: "The design challenge here mainly came down to balancing multiple projects at once. I had to manage my time effectively to ensure the game was completed within the jam's time constraints.",
       tags: ["Unity", "Game Jam", "Narrative"],
       image: "images/Pasta.png",
       playUrl: "https://hatllama.itch.io/spaghetti-western",
+      codeUrl: ""
+    },
+    {
+      title: "Voracis",
+      type: "Card Game — Unity",
+      role: "Team of 3 · Lead designer — systems, balance, card design",
+      blurb: "A no-turn, continuous-play deckbuilder where players explore a small world, gather cards, and take on unique and interesting bosses.",
+      built: [
+        "No-turn action economy: automatic trigger conditions in place of turn order",
+        "Refill-based tension system driving escalation off elapsed actions rather than rounds",
+        "Boss encounter design — each fight built around a distinct pressure the deck has to answer",
+        "Card-condition readability passes so triggers resolve without table arguments"
+      ],
+      designNote: "Design problem: most card games lose tension once players learn the pattern. Removing turns entirely, and tying escalation directly to real elapsed actions rather than rounds, keeps the pressure honest.",
+      tags: ["Systems Design", "Lead Designer"],
+      image: "images/cards.png",
+      playUrl: "",
       codeUrl: ""
     }
   ],
@@ -118,13 +117,13 @@ const SITE_CONTENT = {
   // "outcome" is where you say how the design actually went at the table —
   // including what didn't work. That's the part that shows you understood it.
   tabletopWork: {
-    intro: `Two long-form homebrew D&D campaigns and roughly four years of continuous design work:
+    intro: `Two long-form homebrew D&D campaigns with 50+ custom statblocks, on top of playing D&D since 2020:
     settings, pantheons, factions and plot, plus the monster and encounter design underneath them.
     Click any statblock to read it full size.`,
     campaigns: [
       {
         title: "Ebonthar",
-        summary: "A three year long campaign that followed my players from levels 3 to 15. They explored a large expansive kingdom, unraveled a complex conspiracy and battled their way through a variety of different encounters.",
+        summary: "A three year long campaign (2023–26) that followed my players from levels 3 to 15. They explored a large expansive kingdom, unraveled a complex conspiracy and battled their way through a variety of different encounters.",
         link: "",
         linkLabel: "",
         statblocks: [
@@ -153,8 +152,7 @@ const SITE_CONTENT = {
       },
       {
         title: "Gods Above, Gods Below",
-        summary: "An in-progress campaign set in a world where the gods walk it directly. Currently being adapted into a D&D module for public release, Kanka is notes and a work in progress, not final results.",
-        linkLabel: "Open the world bible in Kanka →",
+        summary: "An in-progress campaign set in a world where the gods walk it directly. An investigation arc from it is in development as a D&D module for public release.",
         statblocks: []
       }
     ]
@@ -177,23 +175,6 @@ const SITE_CONTENT = {
   // ---------- TECHNICAL / SOFTWARE PROJECTS ----------
   technicalProjects: [
     {
-      title: "Riftbound AI",
-      type: "Rules Engine & Playtesting AI",
-      blurb: "A custom rules engine for the card game Riftbound (Duel format) with self-play AI players on top, used to find strong unusual decks and test how new cards change the game. I directed the design, ruled on card interactions, and set the win-rate criteria each AI version had to clear.",
-      disclaimer: "Unofficial fan project. Not affiliated with or endorsed by Riot Games.",
-      sections: [
-        {
-          label: "Highlights",
-          items: [
-            "~290 cards implemented, with hidden information and best-of-three matches.",
-            "Latest AI wins 85–96% against a baseline player across ten decks."
-          ]
-        }
-      ],
-      tags: ["Python", "Custom rules engine", "Reinforcement learning (PPO)", "Information-set MCTS", "Built with Claude Code"],
-      codeUrl: ""
-    },
-    {
       title: "Statblock Forge & War Table",
       type: "D&D Encounter-Prep Toolkit — Tactical Combat Simulator",
       blurb: "DMs usually have to guess whether an encounter is too easy or too deadly. Statblock Forge builds the encounter, and War Table plays it out on a grid thousands of times, then shows the odds and a replay that explains why each creature acted as it did.",
@@ -211,6 +192,23 @@ const SITE_CONTENT = {
       liveUrl: "https://hatllama.github.io/statblock-forge/#forge",
       codeUrl: "https://github.com/hatllama/statblock-forge",
       image: "images/war-table.jpg"
+    },
+    {
+      title: "Riftbound AI",
+      type: "Rules Engine & Playtesting AI",
+      blurb: "A custom rules engine for the card game Riftbound (Duel format) with self-play AI players on top, used to find strong unusual decks and test how new cards change the game. I directed the design, ruled on card interactions, and set the win-rate criteria each AI version had to clear.",
+      disclaimer: "Unofficial fan project. Not affiliated with or endorsed by Riot Games.",
+      sections: [
+        {
+          label: "Highlights",
+          items: [
+            "~290 cards implemented, with hidden information and best-of-three matches.",
+            "Latest AI wins 85–96% against a baseline player across ten decks."
+          ]
+        }
+      ],
+      tags: ["Python", "Custom rules engine", "Reinforcement learning (PPO)", "Information-set MCTS", "Built with Claude Code"],
+      codeUrl: ""
     },
     {
       title: "Riftbound Tournament Overlay",
@@ -238,17 +236,6 @@ const SITE_CONTENT = {
   // ---------- EXPERIENCE ----------
   experience: [
     {
-      title: "Community Playtest & Player Support (Contract)",
-      org: "Kotoko Inc.",
-      dates: "2026–Present",
-      points: [
-        "Run live playtest sessions for a live-service title: field player questions in real time, de-escalate conflicts, and keep the testing environment constructive.",
-        "Deliver structured feedback on assigned mechanics, identifying usability problems and balance issues.",
-        "Act as the reporting line between players and the development team, isolating recurring bugs and writing them up so they're actionable.",
-        "Provide day-to-day operational support for live-service features."
-      ]
-    },
-    {
       title: "Freelance Game Designer",
       org: "Self-Employed",
       dates: "2023–Present",
@@ -271,10 +258,21 @@ const SITE_CONTENT = {
     {
       title: "Backend Developer",
       org: "Lookout",
-      dates: "2025",
+      dates: "Jun 2025 – Mar 2026",
       points: [
         "Designed the testing suite for the backend system on a team of 8+.",
         "Reviewed pull requests and tested team members' code."
+      ]
+    },
+    {
+      title: "Community Playtest & Player Support (Contract)",
+      org: "Kotoko Inc.",
+      dates: "Feb – Aug 2024",
+      points: [
+        "Ran live playtest sessions for a live-service title: field player questions in real time, de-escalate conflicts, and keep the testing environment constructive.",
+        "Delivered structured feedback on assigned mechanics, identifying usability problems and balance issues.",
+        "Acted as the reporting line between players and the development team, isolating recurring bugs and writing them up so they're actionable.",
+        "Provided day-to-day operational support for live-service features."
       ]
     }
   ],
@@ -301,7 +299,7 @@ const SITE_CONTENT = {
   skills: {
     "Design": ["Systems & Mechanics Balancing", "Encounter Design", "Rapid Prototyping", "Playtesting & Iteration", "Tabletop & Homebrew Campaign Design"],
     "Narrative & Worldbuilding": ["Worldbuilding & Lore Architecture", "Narrative Design", "Pantheon & Faction Design", "Multi-Session Arc Structure"],
-    "Engines & Tools": ["Unity", "C#", "JavaScript / TypeScript", "Git & GitHub", "Kanka", "Unreal Engine", "Blueprints", "C++"],
+    "Engines & Tools": ["Unity", "C#", "JavaScript / TypeScript", "Git & GitHub", "Kanka", "Unreal Engine, Blueprints & C++ (learning)"],
     "Playtesting & Player Feedback": ["Live Playtest Facilitation", "Structured Feedback Reporting", "Bug Triage", "Conflict De-escalation"],
     "Languages": ["English", "French", "Spanish"]
   },

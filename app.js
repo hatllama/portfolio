@@ -88,6 +88,15 @@ function render() {
     if (i < metaParts.length - 1) metaWrap.appendChild(el('span', { class: 'pipe', text: '/' }));
   });
 
+  // Résumé and profiles up top, so nobody has to scroll to the bottom for them.
+  const actions = document.getElementById('hero-actions');
+  actions.textContent = '';
+  if (C.resumeUrl) actions.appendChild(el('a', { class: 'resume-btn', text: T.resume, attrs: { href: C.resumeUrl, download: '' } }));
+  [{ label: 'Email', url: `mailto:${C.identity.email}` }, ...(C.identity.links || [])].forEach(link => {
+    const attrs = link.url.startsWith('mailto:') ? { href: link.url } : { href: link.url, target: '_blank', rel: 'noopener' };
+    actions.appendChild(el('a', { class: 'link-chip', text: link.label, attrs }));
+  });
+
   /* ---------- About ---------- */
   document.getElementById('about-text').textContent = (C.about || '').replace(/\s+/g, ' ').trim();
 
