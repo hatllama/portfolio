@@ -85,6 +85,12 @@ const SITE_CONTENT_FR = {
           ]
         },
         {
+          "label": "Playtests",
+          "items": [
+            "Le jeu était trop difficile, alors j'ai passé un bon moment à ajuster la difficulté pour trouver le bon équilibre."
+          ]
+        },
+        {
           "label": "Ce que j'ai appris",
           "items": [
             "Surtout à équilibrer un jeu et à utiliser les retours des gens pour améliorer le produit final."

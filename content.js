@@ -76,6 +76,12 @@ const SITE_CONTENT = {
           ]
         },
         {
+          "label": "Playtesting",
+          "items": [
+            "The game was too hard, so I spent a while fine-tuning the difficulty and figuring out where the sweet spot was."
+          ]
+        },
+        {
           "label": "What I learned",
           "items": [
             "Mainly how to balance, and how to use people's feedback to improve the final product."
